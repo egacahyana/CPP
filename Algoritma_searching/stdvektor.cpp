@@ -27,7 +27,8 @@ int main() {
 
     sort(data.begin(), data.end(), urutanDescanding);
     cout << "Data setelah diurutkan secara descending: ";
-    for( int val : data) cout<< val << " ";cout << endl;
+    for ( int val : data) cout<< val << " ";
+    cout << endl;
     return 0;
 
 }
