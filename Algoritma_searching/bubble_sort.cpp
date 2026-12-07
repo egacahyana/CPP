@@ -36,4 +36,5 @@ int main (){
     bubbleSort(data, n);
     cout<< "data setelah diurutkan secara ascanding";
     tampilkanArray(data, n);
+    return 0;
 }
